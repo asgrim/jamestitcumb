@@ -23,6 +23,16 @@ return [
     [
         'name' => '🥧 A slice of PIE: revolutionising PHP extension installation',
         'type' => 'talk',
+        'date' => new DateTime('2027-01-23'),
+        'event' => 'PHP Benelux 2027',
+        'abstract' => $pieAbstract,
+        'links' => [
+            'PHP Benelux 2027' => ['url' => 'https://conference.phpbenelux.eu/talks/1'],
+        ],
+    ],
+    [
+        'name' => '🥧 A slice of PIE: revolutionising PHP extension installation',
+        'type' => 'talk',
         'date' => new DateTime('2026-06-30'),
         'event' => 'team.blue meet',
         'abstract' => $pieAbstract,
